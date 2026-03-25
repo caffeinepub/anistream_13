@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Dark streaming theme (always dark) */
+    --background: 0.11 0.02 255;
+    --foreground: 0.95 0.008 225;
+    --card: 0.15 0.025 248;
+    --card-foreground: 0.95 0.008 225;
+    --popover: 0.14 0.025 250;
+    --popover-foreground: 0.95 0.008 225;
+    --primary: 0.7 0.17 55;
+    --primary-foreground: 0.11 0.02 255;
+    --secondary: 0.18 0.025 240;
+    --secondary-foreground: 0.95 0.008 225;
+    --muted: 0.2 0.025 245;
+    --muted-foreground: 0.57 0.015 225;
+    --accent: 0.73 0.1 195;
+    --accent-foreground: 0.11 0.02 255;
+    --destructive: 0.6 0.22 27;
+    --destructive-foreground: 0.95 0.008 225;
+    --border: 0.22 0.028 245;
+    --input: 0.2 0.025 245;
+    --ring: 0.7 0.17 55;
+    --chart-1: 0.7 0.17 55;
+    --chart-2: 0.73 0.1 195;
+    --chart-3: 0.82 0.14 82;
+    --chart-4: 0.65 0.19 300;
+    --chart-5: 0.6 0.22 145;
+    --sidebar: 0.14 0.025 250;
+    --sidebar-foreground: 0.95 0.008 225;
+    --sidebar-primary: 0.7 0.17 55;
+    --sidebar-primary-foreground: 0.11 0.02 255;
+    --sidebar-accent: 0.2 0.025 245;
+    --sidebar-accent-foreground: 0.95 0.008 225;
+    --sidebar-border: 0.22 0.028 245;
+    --sidebar-ring: 0.7 0.17 55;
+    /* Custom */
+    --surface: 0.13 0.022 252;
+    --surface-raised: 0.17 0.027 247;
+    --text-secondary: 0.73 0.015 225;
+    --text-dim: 0.57 0.015 225;
+    --orange: 0.7 0.17 55;
+    --orange-bright: 0.72 0.19 52;
+    --teal: 0.73 0.1 195;
+    --star: 0.82 0.14 82;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: oklch(var(--surface));
+  }
+  ::-webkit-scrollbar-thumb {
+    background: oklch(var(--border));
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(var(--text-dim));
+  }
+}
